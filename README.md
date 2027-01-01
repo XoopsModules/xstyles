@@ -160,8 +160,8 @@ CI installs its tools in a temporary directory outside the module checkout.
 Dependabot checks Actions weekly; shared PHP dependency updates belong to the
 development tools installation. Automatic merging
 is off unless maintainers enable the repository's auto-merge feature, configure
-required checks and set `XOOPS_DEPENDABOT_AUTOMERGE=true`. Optional SonarCloud
-analysis requires the matching project and a `SONAR_TOKEN` repository secret.
+required checks and set `XOOPS_DEPENDABOT_AUTOMERGE=true`. SonarCloud uses its
+Automatic Analysis, which needs no token and no workflow.
 
 ## Maintenance
 

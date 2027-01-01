@@ -16,6 +16,21 @@
  */
 
 namespace {
+    interface XoopsFormRendererInterface {}
+
+    class XoopsFormRendererLegacy implements XoopsFormRendererInterface {}
+
+    class XoopsFormRendererBootstrap5 implements XoopsFormRendererInterface {}
+
+    final class XoopsFormRenderer
+    {
+        public static function getInstance(): self {}
+
+        public function set(XoopsFormRendererInterface $renderer): void {}
+
+        public function get(): XoopsFormRendererInterface {}
+    }
+
     class XoopsObject
     {
         /** @var array<string,mixed> */
