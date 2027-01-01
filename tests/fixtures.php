@@ -53,7 +53,7 @@ xoops_load('XoopsFormRenderer');
 XoopsLoad::load('preload');
 XoopsLoad::load('xoopslogger');
 $GLOBALS['xoopsLogger'] = XoopsLogger::getInstance();
-set_exception_handler(static function (Throwable $error): void {
+set_exception_handler(static function (Throwable $error): never {
     fwrite(STDERR, $error::class . ': ' . $error->getMessage() . "\n" . $error->getTraceAsString() . "\n");
     exit(1);
 });

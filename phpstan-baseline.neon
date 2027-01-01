@@ -55,12 +55,6 @@ parameters:
 			path: admin/gallery.php
 
 		-
-			message: '#^Call to static method getInstance\(\) on an unknown class XoopsFormRenderer\.$#'
-			identifier: class.notFound
-			count: 1
-			path: admin/gallery.php
-
-		-
 			message: '#^Call to static method getInstance\(\) on an unknown class XoopsSystemCpanel\.$#'
 			identifier: class.notFound
 			count: 1
@@ -553,18 +547,6 @@ parameters:
 			path: class/Helper.php
 
 		-
-			message: '#^Call to function class_exists\(\) with ''XoopsFormRendererBo…''\|''XoopsFormRendererLe…'' will always evaluate to false\.$#'
-			identifier: function.impossibleType
-			count: 1
-			path: class/LegacyFixtureRenderer.php
-
-		-
-			message: '#^Call to static method getInstance\(\) on an unknown class XoopsFormRenderer\.$#'
-			identifier: class.notFound
-			count: 1
-			path: class/LegacyFixtureRenderer.php
-
-		-
 			message: '#^Function xoops_load not found\.$#'
 			identifier: function.notFound
 			count: 2
@@ -651,12 +633,6 @@ parameters:
 		-
 			message: '#^Call to an undefined method object\:\:isAdmin\(\)\.$#'
 			identifier: method.notFound
-			count: 1
-			path: index.php
-
-		-
-			message: '#^Call to static method getInstance\(\) on an unknown class XoopsFormRenderer\.$#'
-			identifier: class.notFound
 			count: 1
 			path: index.php
 
